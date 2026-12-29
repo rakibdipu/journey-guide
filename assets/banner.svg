@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1D24"/>
+      <stop offset="100%" stop-color="#0E2E3A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1E3A46" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <!-- Route path illustration on right -->
+  <path d="M 680 510 C 760 400, 820 500, 900 330 C 960 200, 1060 320, 1140 190"
+        fill="none" stroke="url(#accent)" stroke-width="6" stroke-dasharray="14 10" stroke-linecap="round"/>
+
+  <!-- Waypoint pins -->
+  <circle cx="680" cy="510" r="18" fill="#0B1D24" stroke="#34D399" stroke-width="5"/>
+  <circle cx="680" cy="510" r="6" fill="#34D399"/>
+  <rect x="630" y="542" width="100" height="32" rx="8" fill="#12303B" stroke="#34D399" stroke-width="1.5"/>
+  <text x="680" y="563" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle">DAY 1</text>
+
+  <circle cx="900" cy="330" r="20" fill="#0B1D24" stroke="#22D3EE" stroke-width="5"/>
+  <circle cx="900" cy="330" r="7" fill="#22D3EE"/>
+  <rect x="850" y="275" width="100" height="32" rx="8" fill="#12303B" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="900" y="296" fill="#CFFAFE" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle">DAY 2</text>
+
+  <circle cx="1140" cy="190" r="22" fill="#0B1D24" stroke="#FBBF24" stroke-width="5"/>
+  <circle cx="1140" cy="190" r="8" fill="#FBBF24"/>
+  <rect x="1088" y="226" width="104" height="32" rx="8" fill="#12303B" stroke="#FBBF24" stroke-width="1.5"/>
+  <text x="1140" y="247" fill="#FEF3C7" font-family="system-ui, sans-serif" font-size="14" font-weight="600" text-anchor="middle">DAY 3</text>
+
+  <!-- Title & Subtitle -->
+  <text x="90" y="320" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="78" font-weight="800" letter-spacing="-1">
+    Journey<tspan fill="#34D399">Guide</tspan>
+  </text>
+  <text x="92" y="376" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500">
+    Interactive Itinerary &amp; Route Optimizer
+  </text>
+  <rect x="92" y="410" width="350" height="44" rx="22" fill="#112C36" stroke="#22D3EE" stroke-width="1.5" opacity="0.9"/>
+  <text x="267" y="438" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="17" font-weight="600" text-anchor="middle">
+    Python • Zero-Dependency • MIT
+  </text>
+</svg>
